@@ -1,0 +1,42 @@
+{
+  "data": {
+    "transcripts": [
+      {
+        "id": "tx_northwind_0610",
+        "title": "Northwind Traders - Pilot Review",
+        "date": "2026-06-10",
+        "duration": 28,
+        "participants": [
+          { "email": "you@example.com", "name": "You" },
+          { "email": "maya@northwind.example", "name": "Maya Okonkwo" }
+        ],
+        "summary": {
+          "overview": "Reviewed the pilot rollout, adoption at 41% of target seats. Maya flagged the auto-escalation threshold as too conservative, so edge cases that should reach a human are being held too long.",
+          "action_items": [
+            "Review the escalation threshold logic",
+            "Share an updated threshold proposal before the June 28 review"
+          ]
+        },
+        "transcript_url": "https://app.fireflies.ai/view/tx_northwind_0610"
+      },
+      {
+        "id": "tx_contoso_0609",
+        "title": "Contoso Retail - UAT Check-in",
+        "date": "2026-06-09",
+        "duration": 22,
+        "participants": [
+          { "email": "you@example.com", "name": "You" },
+          { "email": "daniel@contoso.example", "name": "Daniel Vega" }
+        ],
+        "summary": {
+          "overview": "UAT progressing on the first-touch reminder flow, connect rate at 58%. Sign-off is blocked on a legal review of the disclosure script, expected by June 18.",
+          "action_items": [
+            "Daniel to chase the legal review status internally",
+            "Send finalized disclosure wording for legal's reference"
+          ]
+        },
+        "transcript_url": "https://app.fireflies.ai/view/tx_contoso_0609"
+      }
+    ]
+  }
+}

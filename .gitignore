@@ -1,0 +1,15 @@
+# Real secrets — never commit. See .env.example for the template.
+.env
+credentials.json
+token.json
+
+# OS / editor noise
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Obsidian app config is local-machine-specific (install the plugins listed in
+# the README instead of vendoring their binaries)
+.obsidian/
